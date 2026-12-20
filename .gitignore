@@ -1,0 +1,11 @@
+/build/
+/work/
+*.exe
+*.pdb
+*.ini
+*.log
+*.lnk
+*.zip
+.vs/
+obj/
+bin/
